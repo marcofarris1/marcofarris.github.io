@@ -1,5 +1,5 @@
 ---
-name: design-mobile-apps
+name: sleek-design-mobile-apps
 description: Design mobile app screens with Sleek, edit Sleek projects, and implement their designs in React Native or HTML.
 metadata:
   requires-env: SLEEK_API_KEY

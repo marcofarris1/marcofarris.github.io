@@ -8,6 +8,14 @@
       "source": "danyuchn/asd-ste100-skill",
       "sourceType": "github"
     },
+    "be-ambitious": {
+      "commit": "dc116a3ebd8cf772e4d0930626f67369bd60399d",
+      "computedHash": "b707df0407cf64aa6908585003e51c4c9faf414b01412a264592231b835cf950",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "robonuggets/be-ambitious",
+      "sourceType": "github"
+    },
     "sleek-design-mobile-apps": {
       "commit": "fd46bd2eaf28707c339eda1f6b832a12b2b63e5a",
       "computedHash": "2af677afd3763c6291f1cca82f0d2641be0e190763fba710e1769d7186f16614",
